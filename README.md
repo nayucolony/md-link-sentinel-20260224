@@ -15,3 +15,17 @@ Markdown内のリンク切れを検知して、壊れたURLだけを最小レポ
 ```bash
 python3 scripts/check_links.py .
 ```
+
+## Watchdog 検証（壊れリンク fixture）
+watchdog で検知能力を定期確認するため、意図的な壊れリンク fixture を使った手動検証手順。
+
+```bash
+python3 scripts/check_links.py qa-fixtures/broken-links
+echo $?  # 期待値: 1
+```
+
+期待される結果:
+- 標準出力に `broken.example.invalid` を含む到達不能リンクが表示される
+- 終了コードが `1`（失敗を正しく検知）
+
+直近の実行ログは `artifacts-broken-fixture-scan.txt` に保存済み。
