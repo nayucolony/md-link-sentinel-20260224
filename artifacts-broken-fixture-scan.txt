@@ -1,0 +1,3 @@
+BROKEN LINKS:
+- /Users/nayucolony/.openclaw/workspace/apps/md-link-sentinel-20260224/qa-fixtures/broken-link-fixture.md:5 https://example.invalid/definitely-broken-link
+EXIT_CODE:1
